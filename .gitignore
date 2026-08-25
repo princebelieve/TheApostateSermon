@@ -1,0 +1,13 @@
+# Dependencies and generated deployment output
+node_modules/
+dist/
+
+# Vercel local state and logs
+.vercel/
+*.log
+npm-debug.log*
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/

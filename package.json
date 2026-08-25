@@ -1,0 +1,13 @@
+{
+  "name": "apostate-sermon",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node ./scripts/reflow-sermon.cjs && tailwindcss -i ./src/tailwind.css -o ./dist/styles.css --minify && node ./scripts/build-site.cjs",
+    "dev": "npm run watch",
+    "watch": "tailwindcss -i ./src/tailwind.css -o ./dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

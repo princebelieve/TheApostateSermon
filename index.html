@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary Meta Tags -->
+  <title>The Apostates Sermon — BE GRATEFUL · Lanklace Library</title>
+  <meta name="title" content="The Apostates Sermon — BE GRATEFUL" />
+  <meta name="description" content="A philosophical sermon on gratitude, power, nature, and godhood. Rediscover your divine power. By The Apostate, author of the Lanklace Library." />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://the-apostate-sermon.vercel.app/" />
+  <meta property="og:title" content="The Apostates Sermon — BE GRATEFUL" />
+  <meta property="og:description" content="A philosophical sermon on gratitude, power, nature, and godhood. Rediscover your divine power. By The Apostate, author of the Lanklace Library." />
+  <meta property="og:image" content="https://the-apostate-sermon.vercel.app/apostate.png" />
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://the-apostate-sermon.vercel.app/" />
+  <meta property="twitter:title" content="The Apostates Sermon — BE GRATEFUL" />
+  <meta property="twitter:description" content="A philosophical sermon on gratitude, power, nature, and godhood. Rediscover your divine power. By The Apostate, author of the Lanklace Library." />
+  <meta property="twitter:image" content="https://the-apostate-sermon.vercel.app/apostate.png" />
+  
+  <!-- Favicon -->
+  <link rel="canonical" href="https://the-apostate-sermon.vercel.app/" />
+  <link rel="icon" type="image/png" sizes="512x492" href="/logo.png?v=1" />
+  <link rel="apple-touch-icon" href="/logo.png?v=1" />
+  <link rel="stylesheet" href="/styles.css" />
+  
+  <style>
+    /* Custom styles */
+    body {
+      background: #0b0a0c;
+      background-image: radial-gradient(circle at 20% 30%, #1f0f12 0%, #0b0a0c 90%);
+      color: #e7dcdc;
+      font-family: 'Segoe UI', 'Avenir', system-ui, -apple-system, sans-serif;
+    }
+    .sermon-container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+    .fearful-glow {
+      text-shadow: 0 0 8px rgba(180, 30, 30, 0.5), 0 0 20px rgba(120, 10, 10, 0.3);
+    }
+    .anchor-link {
+      scroll-margin-top: 5rem;
+    }
+    .part-card {
+      background: rgba(18, 14, 16, 0.7);
+      backdrop-filter: blur(4px);
+      border-left: 4px solid #a12323;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.8), inset 0 1px 1px rgba(255, 40, 40, 0.1);
+      transition: border-color 0.25s, box-shadow 0.3s;
+    }
+    .part-card:hover {
+      border-left-color: #d33a3a;
+      box-shadow: 0 8px 32px rgba(150, 20, 20, 0.25), inset 0 1px 1px rgba(255, 60, 60, 0.2);
+    }
+    .heading-god {
+      color: #f0cfcf;
+      letter-spacing: 0.04em;
+      font-weight: 400;
+      border-bottom: 1px solid #4a2a2a;
+      padding-bottom: 0.35rem;
+    }
+    .highlight-blood {
+      color: #d95b5b;
+    }
+    .highlight-gold {
+      color: #d9b382;
+    }
+    .divider-crimson {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #7a2626, #b33a3a, #7a2626, transparent);
+      margin: 1.8rem 0;
+    }
+    .btn-nav {
+      background: #1f1215;
+      border: 1px solid #4c2a2a;
+      color: #dac0c0;
+      transition: 0.2s;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.7);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-nav:hover {
+      background: #331a1a;
+      border-color: #a54545;
+      color: #f0dddd;
+      box-shadow: 0 0 20px rgba(180, 30, 30, 0.4);
+    }
+    .btn-nav .part-label {
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .btn-nav .part-label {
+        display: inline;
+      }
+    }
+    .author-badge {
+      font-size: 0.85rem;
+      background: #191114;
+      padding: 0.5rem 1.2rem;
+      border-radius: 60px;
+      border: 1px solid #3d2626;
+      color: #b69494;
+    }
+    .author-badge a {
+      color: #cd9f9f;
+      text-decoration: underline wavy #752929 1px;
+    }
+    .footnote {
+      border-top: 1px solid #332020;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      color: #8f7a7a;
+    }
+    .image-placeholder {
+      border: 1px solid #4a2a2a;
+      border-radius: 12px;
+      overflow: hidden;
+      text-align: center;
+      color: #6f4a4a;
+      background: rgba(26, 16, 18, 0.6);
+      margin: 1.5rem 0;
+    }
+    .image-placeholder img {
+      width: 100%;
+      aspect-ratio: 3 / 1;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto;
+    }
+    .site-logo { width: 2rem; height: 2rem; object-fit: contain; }
+    .site-logo + span { display: none; }
+    .fallback-text { display: none; }
+    a:focus-visible { outline: 2px solid #d9b382; outline-offset: 3px; }
+    /* Static replacements for the small set of former Tailwind utilities. */
+    .sticky{position:sticky}.top-0{top:0}.z-30{z-index:30}.flex{display:flex}.hidden{display:none}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.gap-1{gap:.25rem}.gap-2{gap:.5rem}.gap-4{gap:1rem}.p-5{padding:1.25rem}.px-4{padding-left:1rem;padding-right:1rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.pl-4{padding-left:1rem}.pb-1{padding-bottom:.25rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mx-auto{margin-left:auto;margin-right:auto}.my-4{margin-top:1rem;margin-bottom:1rem}.my-8{margin-top:2rem;margin-bottom:2rem}.my-10{margin-top:2.5rem;margin-bottom:2.5rem}.w-2\/3{width:66.666667%}.rounded-lg{border-radius:.5rem}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-2{border-left-width:2px}.border-l-4{border-left-width:4px}.border-\[\#2d1c1c\]{border-color:#2d1c1c}.border-\[\#6f2a2a\]{border-color:#6f2a2a}.border-\[\#7c2d2d\]{border-color:#7c2d2d}.border-\[\#b33a3a\]{border-color:#b33a3a}.bg-\[\#0b0a0c\]\/90{background-color:rgba(11,10,12,.9)}.backdrop-blur-sm{backdrop-filter:blur(4px)}.shadow-xl{box-shadow:0 20px 25px -5px rgba(0,0,0,.35)}.drop-shadow-2xl{filter:drop-shadow(0 25px 25px rgba(0,0,0,.3))}.text-center{text-align:center}.text-xs{font-size:.75rem}.text-sm{font-size:.875rem}.text-xl{font-size:1.25rem}.text-2xl{font-size:1.5rem}.text-5xl{font-size:3rem}.text-lg{font-size:1.125rem}.font-light{font-weight:300}.font-medium{font-weight:500}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.underline{text-decoration-line:underline}.text-\[\#5f4545\]{color:#9b7777}.text-\[\#a94747\]{color:#a94747}.text-\[\#b38686\]{color:#b38686}.text-\[\#b38a8a\]{color:#b38a8a}.text-\[\#b88989\]{color:#b88989}.text-\[\#b95a5a\]{color:#b95a5a}.text-\[\#cfa6a6\]{color:#cfa6a6}.text-\[\#d9b382\]{color:#d9b382}.text-\[\#e1d0d0\]{color:#e1d0d0}.text-\[\#e6c2c2\]{color:#e6c2c2}.space-y-3 > * + *{margin-top:.75rem}.space-y-4 > * + *{margin-top:1rem}@media (min-width:640px){.sm\:inline{display:inline}.sm\:text-sm{font-size:.875rem}}@media (min-width:768px){.md\:p-7{padding:1.75rem}.md\:text-3xl{font-size:1.875rem}.md\:text-6xl{font-size:3.75rem}.md\:text-base{font-size:1rem}}@media (max-width:639px){.anchor-link{scroll-margin-top:7rem}.sticky .sermon-container{padding-top:.5rem;padding-bottom:.5rem}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+    /* Reading-first layout */
+    html { scroll-behavior: smooth; }
+    body { background: #100d0e; background-image: radial-gradient(ellipse at 50% -15%, #321619 0%, #100d0e 52%); font-family: Georgia, Cambria, "Times New Roman", serif; font-size: 1.0625rem; line-height: 1.8; }
+    .sticky { border-color: rgba(140, 72, 72, 0.34); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.34); }
+    .sticky > .sermon-container { max-width: 1180px; min-height: 3rem; padding: 0.35rem 1rem; flex-wrap: nowrap; }
+    .sticky > .sermon-container > .flex:first-child { flex: 0 0 auto; }
+    .sticky > .sermon-container > .flex:last-child { flex: 1 1 auto; flex-wrap: nowrap; justify-content: flex-end; overflow-x: auto; scrollbar-width: thin; padding-bottom: 0.1rem; }
+    .site-logo { width: 1.5rem; height: 1.5rem; }
+    .btn-nav { flex: 0 0 auto; border-color: transparent; background: transparent; box-shadow: none; padding: 0.2rem 0.45rem; color: #c9abab; font-family: system-ui, sans-serif; letter-spacing: 0.03em; }
+    .btn-nav:hover { background: #35191b; border-color: #6d3434; box-shadow: none; }
+    main.sermon-container { max-width: 47rem; padding: 3.5rem 1.5rem 6rem; }
+    main.sermon-container > .text-center:first-child { margin: 1rem auto 3rem; }
+    h1 { font-family: system-ui, sans-serif; font-size: clamp(2.6rem, 7vw, 4.8rem) !important; }
+    .image-placeholder { margin: 0 auto 4.25rem; border-color: rgba(156, 89, 89, 0.48); border-radius: 0.75rem; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.32); }
+    .image-placeholder img { aspect-ratio: 16 / 7; }
+    .part-card { margin: 0; padding: 3.5rem 0 !important; background: transparent; border: 0; border-top: 1px solid rgba(134, 71, 71, 0.52); border-radius: 0; box-shadow: none; }
+    .part-card:hover { border-left-color: transparent; box-shadow: none; }
+    .part-card:last-of-type { border-bottom: 1px solid rgba(134, 71, 71, 0.52); }
+    .heading-god { justify-content: center; border-bottom: 0; padding-bottom: 0; color: #e7cccc; font-family: system-ui, sans-serif; font-size: clamp(1.35rem, 3vw, 1.8rem) !important; font-weight: 500; letter-spacing: 0.08em; line-height: 1.35; text-align: center; }
+    .part-card .space-y-3, .part-card .space-y-4 { max-width: 42rem; margin: 2.25rem auto 0; }
+    .part-card .space-y-3 > * + *, .part-card .space-y-4 > * + * { margin-top: 0.9rem; }
+    .part-card p { margin: 0; }
+    .part-card .border-l-2 { margin: 1.8rem 0; padding: 0.25rem 0 0.25rem 1.25rem; }
+    .divider-crimson { margin: 2.5rem auto; }
+    .footnote { margin-top: 4rem; padding-top: 2rem; }
+    @media (max-width: 639px) { body { font-size: 1rem; line-height: 1.72; } .sticky > .sermon-container { min-height: 2.75rem; padding: 0.3rem 0.75rem; } .sticky > .sermon-container > .flex:last-child { justify-content: flex-start; } main.sermon-container { padding: 2rem 1.25rem 4rem; } main.sermon-container > .text-center:first-child { margin-bottom: 2rem; } .part-card { padding: 2.5rem 0 !important; } .part-card .space-y-3, .part-card .space-y-4 { margin-top: 1.75rem; } }
+    /* Editorial manifesto treatment */
+    body { background-color: #090708; background-image: radial-gradient(circle at 50% 0%, #4a171d 0%, #190c10 31%, #090708 72%); }
+    main.sermon-container { max-width: 58rem; padding-top: 4.5rem; }
+    main.sermon-container > .text-center:first-child { position: relative; margin-bottom: 3.5rem; }
+    main.sermon-container > .text-center:first-child::before { content: "A SERMON FOR THE LIVING"; display: block; margin-bottom: 1rem; color: #d9b382; font-family: system-ui, sans-serif; font-size: 0.69rem; font-weight: 700; letter-spacing: 0.28em; }
+    h1 { color: #fff1ec !important; font-size: clamp(3rem, 8vw, 5.8rem) !important; letter-spacing: 0.12em !important; text-shadow: 0 0 18px rgba(255, 152, 139, 0.22), 0 20px 45px rgba(0, 0, 0, 0.72); }
+    h1 span { border-color: #d9b382 !important; }
+    .image-placeholder { position: relative; max-width: 54rem; border: 1px solid #8e4e45; border-radius: 1rem; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(217, 179, 130, 0.12); }
+    .image-placeholder::after { content: "QUESTION · THINK · DISCOVER"; position: absolute; right: 1.25rem; bottom: 0.9rem; color: #fff0dc; font-family: system-ui, sans-serif; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.16em; text-shadow: 0 1px 5px #000; }
+    .part-card { position: relative; margin: 2rem -1.5rem; padding: 4rem 3rem !important; overflow: hidden; background: linear-gradient(135deg, rgba(67, 19, 25, 0.76), rgba(21, 12, 15, 0.94) 58%, rgba(40, 20, 20, 0.82)); border: 1px solid rgba(176, 90, 78, 0.54); border-top: 3px solid #b66a50; border-radius: 1rem; box-shadow: 0 22px 55px rgba(0, 0, 0, 0.36); }
+    .part-card::before { content: "✦"; display: block; margin-bottom: 1.1rem; color: #d9b382; font-family: system-ui, sans-serif; font-size: 0.8rem; letter-spacing: 0.5em; text-align: center; }
+    .part-card:hover { transform: translateY(-2px); border-left-color: rgba(176, 90, 78, 0.54); box-shadow: 0 28px 65px rgba(0, 0, 0, 0.48), 0 0 26px rgba(163, 35, 35, 0.14); }
+    .heading-god { color: #ffe5da; font-size: clamp(1.5rem, 3.5vw, 2.25rem) !important; font-weight: 700; letter-spacing: 0.1em; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.75); }
+    .heading-god span { color: #d9b382 !important; }
+    .part-card .space-y-3, .part-card .space-y-4 { max-width: 39rem; margin-top: 2rem; color: #f2dddd; text-align: center; }
+    .part-card .space-y-3 > * + *, .part-card .space-y-4 > * + * { margin-top: 0.7rem; }
+    .part-card p { font-size: 1.06rem; line-height: 1.72; }
+    .part-card .space-y-4 > p:first-child, .part-card .space-y-3 > p:first-child { color: #f3c48b; font-family: system-ui, sans-serif; font-size: 1.32rem; font-weight: 600; letter-spacing: 0.015em; line-height: 1.45; }
+    .part-card .border-l-2 { border-left: 0; border-top: 1px solid rgba(217, 179, 130, 0.45); border-bottom: 1px solid rgba(217, 179, 130, 0.45); margin: 2.2rem auto; padding: 1.4rem 1rem; color: #ffe8c4; font-size: 1.18rem; line-height: 1.6; }
+    .highlight-blood { color: #ff9a91; }
+    .highlight-gold { color: #f4ca8e; }
+    .divider-crimson { background: linear-gradient(90deg, transparent, #d9b382, #b73b3b, #d9b382, transparent); }
+    .footnote { border-top-color: rgba(176, 90, 78, 0.5); color: #cfa6a6; }
+    @media (max-width: 639px) { main.sermon-container { padding-top: 3rem; } .part-card { margin: 1.25rem -0.5rem; padding: 3rem 1.25rem !important; border-radius: 0.75rem; } .part-card p { font-size: 1rem; } .image-placeholder::after { right: 0.75rem; bottom: 0.65rem; font-size: 0.53rem; letter-spacing: 0.1em; } }
+    /* The argument, not decoration, leads the page. */
+    body {
+      background: #0d0c0e;
+      background-image: radial-gradient(circle at 50% 0%, rgba(93, 32, 35, 0.42), transparent 34rem);
+      color: #eee4e1;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main.sermon-container { max-width: 52rem; padding: 5.5rem 1.5rem 7rem; }
+    main.sermon-container > .text-center:first-child::before { content: "AN APPEAL TO PARTICIPATE"; color: #e3b67c; }
+    h1 { font-size: clamp(3.2rem, 9vw, 6.4rem) !important; font-weight: 300; letter-spacing: 0.1em !important; }
+    .image-placeholder { margin-bottom: 1.5rem; border-radius: 0.25rem; box-shadow: none; }
+    .image-placeholder::after { display: none; }
+    .image-placeholder img { aspect-ratio: 2.4 / 1; filter: saturate(0.75) contrast(1.08); }
+    .part-card {
+      margin: 0;
+      padding: 6.5rem 0 !important;
+      overflow: visible;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      transform: none !important;
+    }
+    .part-card::before {
+      content: attr(data-chapter);
+      width: 3.1rem;
+      height: 3.1rem;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 1.6rem;
+      border: 1px solid rgba(227, 182, 124, 0.7);
+      border-radius: 50%;
+      color: #e3b67c;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0;
+    }
+    .part-card + .part-card { border-top: 1px solid rgba(227, 182, 124, 0.22); }
+    .part-card:last-of-type { border-bottom: 0; }
+    .part-card:hover { border-left-color: transparent; box-shadow: none; }
+    .heading-god {
+      display: block;
+      color: #fff3ee;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: clamp(1.7rem, 4vw, 2.8rem) !important;
+      font-weight: 300;
+      letter-spacing: 0.055em;
+      line-height: 1.15;
+      text-align: center;
+    }
+    .heading-god span { display: none; }
+    .heading-god::after {
+      content: attr(data-dek);
+      display: block;
+      max-width: 34rem;
+      margin: 1.45rem auto 0;
+      color: #d2b5ad;
+      font-family: Georgia, Cambria, serif;
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 1.55;
+    }
+    #part1 .heading-god::after { content: "Everything you call yours began as an inheritance."; }
+    #part2 .heading-god::after { content: "The Most High is not possession. It is the living whole that produced us."; }
+    #part3 .heading-god::after { content: "A life continues through the consequences it leaves in the world."; }
+    #part4 .heading-god::after { content: "The past is alive in every condition we inherit."; }
+    #part5 .heading-god::after { content: "Every action is a seed. Every seed enters a future you may never see."; }
+    #part6 .heading-god::after { content: "Power begins when you see that definitions can be challenged and remade."; }
+    #part7 .heading-god::after { content: "Power is a tool. The question is what your power makes possible."; }
+    #part8 .heading-god::after { content: "Having power is not proof that one life is worth more than another."; }
+    #part9 .heading-god::after { content: "Freedom includes the work of naming yourself."; }
+    #part10 .heading-god::after { content: "Your life becomes visible in what you leave capable of growing."; }
+    /* Read each section as a spoken address: narrow, paced, and centered. */
+    .part-card .space-y-3, .part-card .space-y-4 { max-width: 39rem; margin: 3rem auto 0; color: #efe6e3; text-align: center; }
+    .part-card .space-y-3 > * + *, .part-card .space-y-4 > * + * { margin-top: 0.75rem; }
+    .part-card p { font-size: 1.04rem; line-height: 1.78; }
+    .part-card .space-y-4 > p:first-child, .part-card .space-y-3 > p:first-child { color: #fff0df; font-family: Georgia, Cambria, serif; font-size: 1.35rem; font-weight: 400; line-height: 1.55; }
+    .part-card .border-l-2 { max-width: 35rem; border-left: 0; border-top: 1px solid rgba(227, 182, 124, 0.45); border-bottom: 1px solid rgba(227, 182, 124, 0.45); color: #ffe6c4; font-family: Georgia, Cambria, serif; text-align: center; }
+    .highlight-blood { color: #f09b92; }
+    .highlight-gold { color: #f3ca91; }
+    .divider-crimson { width: min(12rem, 60%); margin: 2.5rem auto; }
+    .footnote { max-width: 39rem; margin: 0 auto; border-top-color: rgba(227, 182, 124, 0.24); }
+    @media (max-width: 639px) { main.sermon-container { padding: 3.5rem 1.25rem 5rem; } .part-card { padding: 4.5rem 0 !important; } .part-card .space-y-3, .part-card .space-y-4 { margin-top: 2.25rem; } .part-card p { font-size: 1rem; line-height: 1.7; } }
+    /* Long-form editorial reading: ideas flow in paragraphs, not verse lines. */
+    .part-card .space-y-3, .part-card .space-y-4 { max-width: 42rem; text-align: left; }
+    .part-card p { font-family: Georgia, Cambria, "Times New Roman", serif; font-size: 1.13rem; line-height: 1.82; text-align: left; }
+    .part-card .space-y-4 > p:first-child, .part-card .space-y-3 > p:first-child { color: #efe6e3; font-family: Georgia, Cambria, "Times New Roman", serif; font-size: 1.13rem; font-weight: 400; line-height: 1.82; }
+    .part-card .space-y-4 > p:first-child::first-letter, .part-card .space-y-3 > p:first-child::first-letter { float: left; margin: 0.08em 0.12em 0 0; color: #e3b67c; font-family: ui-serif, Georgia, serif; font-size: 4.2em; font-weight: 400; line-height: 0.72; }
+    .sermon-subheading { margin: 3.5rem 0 1.25rem; color: #e3b67c; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.18em; line-height: 1.35; text-align: left; }
+    .part-card blockquote { margin: 2.4rem 0; padding: 0.25rem 0 0.25rem 1.4rem; border: 0; border-left: 2px solid #e3b67c; color: #fff0dc; font-family: Georgia, Cambria, "Times New Roman", serif; font-size: 1.32rem; font-style: italic; line-height: 1.55; text-align: left; }
+    @media (max-width: 639px) { .part-card p, .part-card .space-y-4 > p:first-child, .part-card .space-y-3 > p:first-child { font-size: 1.05rem; line-height: 1.75; } }
+    /* Editorial hierarchy: scan first, then settle into the argument. */
+    .argument-map { margin: 1.5rem 0 5rem; padding: 2.6rem 2.75rem 2.4rem; border-top: 3px solid #e3b67c; background: #171216; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.24); }
+    .eyebrow { margin: 0 0 0.7rem; color: #e3b67c; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; }
+    .argument-map h2 { max-width: 38rem; margin: 0; color: #fff4ee; font-family: Georgia, Cambria, serif; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 400; letter-spacing: -0.035em; line-height: 1.08; }
+    .argument-intro { max-width: 40rem; margin: 1.35rem 0 0; color: #d9c4bf; font-family: Georgia, Cambria, serif; font-size: 1.12rem; line-height: 1.65; }
+    .argument-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin-top: 2.25rem; background: rgba(227, 182, 124, 0.25); }
+    .argument-points div { display: grid; gap: 0.45rem; min-height: 8.2rem; padding: 1.25rem; background: #21191d; }
+    .argument-points strong { color: #f2ca92; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.72rem; letter-spacing: 0.09em; }
+    .argument-points span { color: #e5d8d4; font-family: Georgia, Cambria, serif; font-size: 0.98rem; line-height: 1.45; }
+    .part-card .space-y-3, .part-card .space-y-4 { max-width: 43rem; text-align: left; }
+    .part-card .space-y-3 > * + *, .part-card .space-y-4 > * + * { margin-top: 1.15rem; }
+    .part-card p, .part-card .space-y-4 > p:first-child, .part-card .space-y-3 > p:first-child { color: #eee4e1; text-align: left; }
+    .part-card .space-y-4 > p:first-child::first-letter, .part-card .space-y-3 > p:first-child::first-letter { float: none; margin: 0; font: inherit; color: inherit; }
+    .sermon-subheading { position: relative; margin: 4rem 0 1.4rem; padding-top: 1rem; border-top: 1px solid rgba(227, 182, 124, 0.45); font-size: 0.78rem; }
+    .part-card blockquote { max-width: 39rem; margin: 2.2rem 0; text-align: left; }
+    #part5, #part10 { border-top-color: #e3b67c; }
+    @media (max-width: 639px) { .argument-map { margin: 1.25rem -0.25rem 3.5rem; padding: 2rem 1.35rem; } .argument-points { grid-template-columns: 1fr; } .argument-points div { min-height: 0; } }
+    /* A quiet botanical print gives the page warmth without adding another asset. */
+    body {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%23d8af79' stroke-width='1' opacity='.12'%3E%3Cpath d='M32 330C80 265 90 190 58 105M58 205c-27-25-35-53-26-77M72 174c30-17 43-43 40-70M84 297c33-8 58-28 70-57'/%3E%3Cpath d='M58 128c-18-9-27-24-26-43 18 3 29 16 26 43ZM72 174c9-20 26-31 48-33-2 20-17 32-48 33ZM84 297c17-17 37-22 58-15-9 18-29 24-58 15Z'/%3E%3Ccircle cx='58' cy='105' r='8'/%3E%3Cpath d='M294 34c-45 65-54 140-23 225m23-101c29 19 42 45 38 73m-51-45c-27-20-39-47-34-75m-1 147c-32 6-57 24-72 51'/%3E%3Cpath d='M294 158c19-8 37-4 52 13-18 10-37 6-52-13Zm-13 28c-9-20-25-32-47-36 0 21 15 34 47 36Zm-35 72c-17 16-37 20-58 11 11-17 31-21 58-11Z'/%3E%3Ccircle cx='294' cy='34' r='8'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(circle at 50% 0%, rgba(93, 32, 35, 0.42), transparent 34rem);
+      background-attachment: fixed, fixed;
+      background-size: 360px 360px, auto;
+    }
+    .part-card, .argument-map { backdrop-filter: blur(2px); }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<div class="sticky top-0 z-30 bg-[#0b0a0c]/90 backdrop-blur-sm border-b border-[#2d1c1c] py-3 px-4 shadow-xl">
+  <div class="sermon-container flex flex-wrap items-center justify-between gap-2">
+    <div class="flex items-center gap-2">
+      <img src="/logo.png" alt="The Apostate logo" width="32" height="32" class="site-logo" />
+      <span class="text-xl font-light tracking-wider text-[#b95a5a] fearful-glow">⛧</span>
+      <span class="font-medium text-[#cfa6a6] tracking-wide hidden sm:inline">THE APOSTATES SERMON</span>
+    </div>
+    <div class="flex flex-wrap items-center gap-1 text-xs sm:text-sm">
+      <a href="#part1" class="btn-nav"><span class="part-label">Part </span>1</a>
+      <a href="#part2" class="btn-nav"><span class="part-label">Part </span>2</a>
+      <a href="#part3" class="btn-nav"><span class="part-label">Part </span>3</a>
+      <a href="#part4" class="btn-nav"><span class="part-label">Part </span>4</a>
+      <a href="#part5" class="btn-nav"><span class="part-label">Part </span>5</a>
+      <a href="#part6" class="btn-nav"><span class="part-label">Part </span>6</a>
+      <a href="#part7" class="btn-nav"><span class="part-label">Part </span>7</a>
+      <a href="#part8" class="btn-nav"><span class="part-label">Part </span>8</a>
+      <a href="#part9" class="btn-nav"><span class="part-label">Part </span>9</a>
+      <a href="#part10" class="btn-nav"><span class="part-label">Part </span>10</a>
+    </div>
+  </div>
+</div>
+
+<main class="sermon-container">
+
+  <!-- ===== HEADER ===== -->
+  <div class="text-center my-8">
+    <h1 class="text-5xl md:text-6xl font-light tracking-widest text-[#e6c2c2] fearful-glow drop-shadow-2xl">
+      <span class="border-b-2 border-[#7c2d2d] pb-1">BE GRATEFUL</span>
+    </h1>
+    <div class="mt-4 text-[#b88989] italic text-sm md:text-base flex flex-wrap justify-center gap-4">
+      <span>◈ The Apostate</span>
+      <span class="author-badge">
+        Author of the <a href="https://lanklace.globalcreest.com" target="_blank" rel="noopener">Lanklace Library</a>
+      </span>
+    </div>
+    <div class="divider-crimson w-2/3 mx-auto mt-6"></div>
+  </div>
+
+  <!-- ===== HERO IMAGE ===== -->
+  <div class="image-placeholder" id="hero-image">
+    <!-- 
+      ============================================================
+      IMAGE INSTRUCTION: Replace the src below with your actual image.
+      Recommended: A dramatic landscape, storm, or fiery sky.
+      ============================================================
+    -->
+    <img 
+      src="/apostate.png" 
+      alt="Dramatic landscape representing Nature and the Most High"
+      width="1200"
+      height="400"
+      fetchpriority="high"
+    />
+    <p class="fallback-text mt-2">⬆ Replace this image with your own. Edit the <code>src</code> attribute in the <code>#hero-image</code> div.</p>
+  </div>
+
+  <aside class="argument-map" aria-labelledby="argument-map-title">
+    <p class="eyebrow">THE ARGUMENT IN BRIEF</p>
+    <h2 id="argument-map-title">You inherited a world. What will you add to it?</h2>
+    <p class="argument-intro">This sermon does not ask for passive belief. It argues that Nature is the source from which we emerged, that every life leaves consequences, and that power is meaningful only when it is used to create, protect, and enlarge what is possible for others.</p>
+    <div class="argument-points">
+      <div><strong>01 — Inherit</strong><span>We begin inside an inheritance made by Nature and by people who came before us.</span></div>
+      <div><strong>02 — Participate</strong><span>Our actions enter the world as causes; someone else may live with their effects.</span></div>
+      <div><strong>03 — Become capable</strong><span>Knowledge, freedom, and resources make deliberate participation possible.</span></div>
+      <div><strong>04 — Leave a harvest</strong><span>The test is not what we claimed, but what became possible because we lived.</span></div>
+    </div>
+  </aside>
+
+  <!-- ============================================================ -->
+  <!-- PART 1                                                         -->
+  <!-- ============================================================ -->
+  <section id="part1" data-chapter="01" data-dek="Everything you call yours began as an inheritance." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 1 — WHO SHOULD TAKE THE GLORY?
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p><span class="highlight-blood font-medium">What does it mean to be grateful?</span> To be grateful is more than saying thank you. Gratitude is the recognition that your existence and your achievements are not entirely yours. Before you arrived, something was already here. Before you learned to speak, somebody had already spoken. Before you learned to walk, somebody had already built the ground on which you walk.</p>
+      <p>Before you learned to think, generations of human beings had already struggled, discovered, failed, created and preserved knowledge. And before humanity did any of these things— Nature was already here. The air you breathe was here. The water you drink was here. The earth beneath your feet was here. The sun was here. Rain was here.</p>
+      <p>Seeds were here. Reproduction was here. Life was already participating in the process that eventually produced you. So when we say "Give God the glory," I want to ask a question that religion has too often answered before allowing us to think: Who is God? And perhaps even more importantly: Who is the Most High?</p>
+      <p>The Bible gives us a remarkable statement in Psalm 82: There it is. You are gods. And we are the children of the Most High. But who is the Most High? Religious traditions have given different answers. They have given the Most High different names. They have described gods in different forms. They have built temples, churches, mosques and shrines around their understanding of the divine.</p>
+      <p>But before any of those names existed— Nature was already here. The earth was already producing. The sun was already shining. Rain was already falling. Living things were already reproducing. Death was already returning matter to the earth. The mystery of existence was already surrounding humanity. And perhaps what we have called God throughout history has often been the name we gave to the part of Nature we did not yet understand.</p>
+      <p>As knowledge advances, some mysteries become ordinary knowledge. What once appeared supernatural can become natural. What once required a miracle can become technology. What once required divine explanation can eventually receive a scientific explanation. But the discovery does not create the thing. Light does not create what was already in the darkness. Light merely allows us to see it.</p>
+      <p>That is why I do not believe that humanity should be ashamed of changing its understanding. What is true does not become true because we believe it. What is false does not become true because our ancestors believed it. Time tests both. And that is why gratitude must begin with Nature. Not because Nature needs our worship.</p>
+      <p>But because we are its offspring. But there is another god you must learn to appreciate. Yourself. Learn to praise yourself. Not because you are perfect. Not because everything you have done is worthy of praise. But because you must learn to recognize your own participation. You survived things. You learned things. You created things. You changed things. You helped people.</p>
+      <p>You made mistakes. You corrected some of them. You became somebody you were not before. Give yourself the glory for the parts that truly belong to you. Even the gods of religious stories often declare their own greatness. Why should you be ashamed of acknowledging yours? The story you tell people about yourself matters. The narrative you give people will influence what they accept or dispute about you.</p>
+      <p>And sometimes it is better to contradict yourself than to surrender your identity to other people's imagination. Because if you refuse to tell your own story, people will write one for you. And they may write one that you cannot recognize. The Advocate of the Apostate describes itself as a text calling people to "rediscover their own divine power."</p>
+      <p>That is not an invitation to become arrogant. It is an invitation to stop pretending that the divine is always somewhere else. Then there are the people fate brings across your path. Be grateful for the good ones. Appreciate what they contributed. But also learn to appreciate the difficult ones—not because their cruelty was good, but because your experience with them became part of what you learned. There is a difference between appreciating an experience and calling the thing that caused the experience good.</p>
+      <p>Do not call cruelty kindness. Do not call oppression justice. Do not call evil good simply because something useful was learned from it. Instead say: "What happened to me was wrong, but I will decide what I make of it." That is the beginning of godhood. Because you cannot always choose what happens to you.</p>
+      <p>But you can sometimes choose what happens because it happened to you. And that is where gratitude becomes more than an emotion. It becomes a philosophy.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 2                                                         -->
+  <!-- ============================================================ -->
+  <section id="part2" data-chapter="02" data-dek="The Most High is not possession. It is the living whole that produced us." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 2 — WHO ARE THE CHILDREN OF THE MOST HIGH?
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>Psalm 82 does not merely say: "Ye are gods." It continues: "And all of you are children of the most High." Then comes the word that changes the direction of the passage: "But ye shall die like men, and fall like one of the princes." Why? Because human beings have a tendency to define gods through what they possess.</p>
+      <p>Princes. Kings. Mighty men. Powerful men. These are names humans give to beings they consider superior. But read the beginning of the Psalm. "God standeth in the congregation of the mighty; he judgeth among the gods." And then: "Defend the poor and fatherless: do justice to the afflicted and needy." "Deliver the poor and needy."</p>
+      <p>This is a very different definition of godhood. A god is not merely someone who possesses power. A god is someone who participates. Someone who can affect the environment. Someone who can defend. Someone who can create. Someone who can destroy. Someone who can alter what happens next. And this is where the word "but" becomes important.</p>
+      <p>You are gods— but you can die like men. You can possess enormous potential— but you can still waste it. You can inherit the Most High— but you can still become passive. You can call yourself a god— but if you spend your life merely competing for possessions, status and recognition, you may never discover what your godhood was for.</p>
+      <p>The problem is not that gods die. The problem is that gods can live without ever participating meaningfully. They can become like princes—high-minded, possessive, competitive, obsessed with what belongs to them. And that is why the Advocate of the Apostate asks questions such as "The God Who Was Always You" and "Guard Your Glory." Perhaps the real apostasy is not merely leaving a religion.</p>
+      <p>Perhaps it is leaving behind the belief that your power must always come from somewhere outside yourself. People have tried to explain our origin through dust and fire. One tradition speaks of humanity emerging from dust. Another speaks of beings created from fire. But look at Nature. Dust is Nature. Fire is Nature. Earth is Nature. Water is Nature. The man who plants the seed is Nature. The woman who carries the child is Nature.</p>
+      <p>The child is Nature. The womb is Nature. The food that nourishes the body is Nature. The elements that eventually make up the body are Nature. So whether our ancestors described our origin through dust, fire, breath, water, clay or some other sacred image, we can see something underneath all those stories: We are products of Nature's processes.</p>
+      <p>And when we die, we do not disappear from Nature. We return. Burn the body. Bury the body. Nature receives it. The matter continues. But something else continues too. Our effects. Your body may be buried in the earth. But your deeds can be buried in memory. And memory does not necessarily age in the same way the body does.</p>
+      <p>A person can die at thirty and remain thirty forever in the memory of someone who loved them. A person can die as a child and remain a child in the memory of their parents. A person can die as a young person and remain young in an old photograph. But more importantly— your influence can outlive your image.</p>
+      <p>You can leave knowledge. Love. Fear. Trauma. Wisdom. Inventions. Children. Ideas. Institutions. Stories. And those things can continue changing the world after your body has returned to Nature.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 3                                                         -->
+  <!-- ============================================================ -->
+  <section id="part3" data-chapter="03" data-dek="A life continues through the consequences it leaves in the world." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 3 — WHAT REALLY HAPPENS AFTER WE DIE?
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>Religions have offered many answers. Heaven. Hell. Judgment. Reward. Punishment. Reincarnation. Resurrection. But perhaps before we decide where the dead go, we should first examine what we can actually observe. When somebody dies, their body returns to Nature. But does everything they produced die? No. History proves otherwise. Socrates died. His questions survived. Aristotle died.</p>
+      <p>His ideas survived. Jesus died. The movement associated with his life survived and profoundly influenced civilization. Muhammad died. The movement associated with his teachings continued shaping societies across continents. Galileo died. His observations continued changing human understanding. Newton died. The mathematical framework he developed continued shaping science. Darwin died. His explanation of evolution continued transforming how humanity understands life.</p>
+      <p>Louis Pasteur died. The consequences of his scientific work remain embedded in modern biology and medicine. Nikola Tesla died. The electrical technologies he helped develop remain part of the modern world. The Wright brothers died. Human beings continue flying through the skies. Alan Turing died. We now live in a computational civilization. Tim Berners-Lee is alive, but the point is already visible in the World Wide Web: one human contribution can become a global environment that outlives generations.</p>
+      <p>So ask yourself: Did these people really disappear? Their bodies did. Their participation did not. They became part of what came after them. Maybe we have been looking for an afterlife exclusively in another world. But what if part of the afterlife is already visible? A teacher dies. The lesson remains. A mother dies. Her love remains in the child. A writer dies. The reader carries the words. An inventor dies. The invention continues working. A cruel person dies.</p>
+      <p>The trauma may remain. A tyrant dies. The political consequences may remain. A liberator dies. The freedom may remain. So perhaps the better question is not: "Where does the dead person go?" but: "What continues because that person lived?" That is a question history can answer. Perhaps heaven and hell are not only destinations. Perhaps they can also be conditions created by living beings. A person can make another person's life heavenly. A person can make another person's life hell. A loving parent can create an environment in which a child grows confidently. An abusive parent can create an environment in which a child grows frightened.</p>
+      <p>A teacher can open a door. Another teacher can close one. A government can create opportunity. Another can destroy it. A community can provide belonging. Another can create exclusion. So perhaps the angels and demons we have imagined as invisible beings can sometimes be understood through something much closer to us: the environments we create for one another.</p>
+      <p>The angel may be the person who creates an opportunity. The demon may be the person who destroys one. And sometimes the same human being can be both. This means that every life is producing an afterlife of some kind. You are creating something that may outlive you. The question is: What? Love? Knowledge? Opportunity? Healing? Fear? Trauma? Ignorance? Hatred? Creation? Destruction? That is why the question of death should lead us back to the question of life. Not: "How long will I exist?"</p>
+      <p>But: "What will exist because I did?" And that leads us into history. Because the world we inherited is an enormous harvest planted by people who are no longer here. Which brings us to the next question: What are we planting?</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 4                                                         -->
+  <!-- ============================================================ -->
+  <section id="part4" data-chapter="04" data-dek="The past is alive in every condition we inherit." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 4 — THE DEAD WHO NEVER LEFT
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>If you want to understand what remains after death, do not begin in heaven. Begin in history. Before electricity, there was a different world. Before modern medicine, there was a different world. Before aviation, there was a different world. Before computers, there was a different world. Before the internet, there was a different world. And human beings changed that world.</p>
+      <p>Socrates planted questions. Aristotle planted inquiry. Galileo planted observation. Newton planted mathematical understanding. Darwin planted a new understanding of life. Pasteur helped humanity understand an invisible biological world. Tesla helped humanity harness electricity. The Wright brothers helped humanity leave the ground. Turing helped lay foundations for modern computing. Others planted things that were far more destructive.</p>
+      <p>Genghis Khan. Christopher Columbus. Leopold II. Hitler. Stalin. Their bodies are gone too. But their consequences remain. And this gives us an uncomfortable truth: Death does not make a life harmless. A person can die and continue producing suffering. A person can die and continue producing freedom. A person can die and continue producing knowledge.</p>
+      <p>A person can die and continue producing ignorance. A person can die and continue producing love. A person can die and continue producing fear. The dead are not equally absent. This is why gratitude must also be directed toward the dead. We are constantly harvesting what other people planted. You use knowledge you did not discover. You use roads you did not build. You use technologies you did not invent. You read languages you did not create. You benefit from medical discoveries made by people who died long before you were born.</p>
+      <p>You live inside institutions created by generations before you. You are surrounded by the consequences of lives you never knew. And one day, other people will be surrounded by the consequences of yours. So perhaps the afterlife is not merely what happens to you after death. Perhaps it is also what happens because of you after death.</p>
+      <p>And that changes the meaning of immortality. You do not necessarily have to remain conscious forever to leave something eternal. Something you produce can continue without you.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 5                                                         -->
+  <!-- ============================================================ -->
+  <section id="part5" data-chapter="05" data-dek="Every action is a seed. Every seed enters a future you may never see." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 5 — SEEDTIME AND HARVEST
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>And now we can return to one of the oldest observations of human civilization: "While the earth remaineth, seedtime and harvest… shall not cease." We have often treated such words as religious promises. But look at Nature. It is also an observation. Seeds produce consequences. Actions produce consequences. Environments produce consequences. Human beings produce consequences.</p>
+      <p>So perhaps karma deserves another look. Not because we must accept every religious explanation attached to karma. But because the underlying observation is difficult to deny: We plant things, and things grow from what we plant. You plant kindness. You may produce trust. You plant hatred. You may produce hatred. You plant knowledge. You may produce understanding.</p>
+      <p>You plant ignorance. You may produce confusion. You create opportunity. Someone may use it. You destroy opportunity. Someone may spend years suffering because of it. That is karma that we can see. We do not necessarily need an invisible accountant keeping a supernatural ledger. Nature already contains consequences. This is where the traditional doctrine becomes more complicated. If everything we experience is simply the result of what we personally planted, what do we say about the child born into suffering? What did the child plant? What did the newborn choose? What previous decision can we honestly demonstrate that produced its circumstances? Perhaps fate is not punishment.</p>
+      <p>Perhaps fate is simply the soil into which we arrive. We do not choose our parents. We do not choose our birthplace. We do not choose our generation. We do not choose the economic circumstances waiting for us. We do not choose every person who enters our lives. We inherit a world already under cultivation.</p>
+      <p>We are born into somebody else's harvest. And that is why I refuse to call a suffering child guilty simply because suffering exists. Perhaps the child is not harvesting its own seed. Perhaps it is harvesting something planted by people before it. But once we arrive in the garden, something changes. We become capable of planting. We become capable of modifying the environment. We become capable of creating opportunities. We become capable of blocking them. We become capable of destroying them. And this brings us back to the gods. We are the children of the Most High.</p>
+      <p>If we are gods, then we are also gardeners. And the angels and demons around us may not need to be invisible creatures. They can be the environments we create. A person who gives another person an opportunity becomes an angel in that person's environment. A person who deliberately destroys another person's opportunity can become a demon in that environment.</p>
+      <p>A teacher can become an angel. A tyrant can become a demon. A parent can become either. A government can become either. A society can become either. And sometimes one person can create heaven for one individual and hell for another. Because human beings are not simple. This is where I would challenge the common assumption about karma. Perhaps we have been too focused on: "I plant, therefore I must personally harvest." But look at Nature. A farmer may plant a tree and die before it bears fruit. His children eat the fruit. His grandchildren rest beneath its shade. People who never knew him may eventually enjoy what he planted.</p>
+      <p>The farmer planted. Someone else harvested. And this happens everywhere. A scientist plants knowledge. Another generation harvests it. A parent plants love. A child carries it forward. A teacher plants understanding. A student uses it decades later. An inventor plants a technology. Humanity harvests it. A tyrant plants hatred. Another generation may inherit it. A colonial system plants structures.</p>
+      <p>People centuries later may still live inside them. So perhaps karma is not: "The universe will personally pay you back." Perhaps karma is: "Nothing you introduce into the world is guaranteed to stop with you." Your actions enter the environment. The environment carries them. People carry them. Institutions carry them. Memory carries them. History carries them.</p>
+      <p>And eventually, someone harvests. Perhaps this is where we should revisit reincarnation. If a good person dies before seeing the result of their goodness, must that person be born again to receive it? I cannot claim to know that reincarnation is impossible. But neither can I claim that it has been demonstrated simply because ancient traditions teach it. And there is a serious question: If I am reborn but cannot remember my previous life, what exactly is being continued?</p>
+      <p>If the person cannot remember the life that supposedly produced the karma, how does that person consciously learn from it? Perhaps there are traditional answers. But we are allowed to ask questions. And perhaps there is another form of reincarnation already visible. A teacher dies. His knowledge is born again in the student. A mother dies.</p>
+      <p>Her love is born again in her children. A writer dies. Her ideas are born again in the reader. An inventor dies. His invention continues creating new possibilities. A person dies. But the consequences of that person's actions continue appearing in other people. Perhaps something can reincarnate without the individual consciousness reincarnating. Instead of asking only: "Who was I in my previous life?" ask: "What from previous lives is living through me?" Your language came from people before you. Your knowledge came from people before you. Your culture came from people before you. Your technology came from people before you. Your habits may have been inherited from people before you.</p>
+      <p>Your fears may have been inherited from people before you. Your opportunities may have been created by people before you. You are already carrying the past. And whatever you do now becomes part of what the future carries. That is a form of continuity we can actually observe. Here is where I must be careful—even with this sermon. I am not asking you to replace one religious authority with another. I am not saying: "Believe me because I have discovered the truth." No. There is a difference between what is true, what is false, and what is merely acceptable to the knowledge of a particular generation.</p>
+      <p>Aristotle did not become wrong when somebody centuries later disproved one of his claims. If that claim was false, it was already false. What changed was humanity's ability to see the error. And the same is true of truth. A truth can be rejected today. Time may reveal it tomorrow. Its rejection does not make it false.</p>
+      <p>Its acceptance does not make it true. Time tests both. This is why knowledge advances. Light does not suddenly make something that never existed appear. Light reveals what was already there. So when future generations discover something that proves one of our present ideas wrong, they have not necessarily destroyed truth. They may simply have increased the light.</p>
+      <p>And if something I say today cannot survive that light, then it should not survive. That is not a failure of Nature. It is a failure of my understanding. And there is another boundary we must never cross. To understand why somebody did something is not to declare that what they did was good. To understand religious history is not to accept every religious doctrine. To understand oppression is not to justify oppression. To understand cruelty is not to call cruelty kindness. To appreciate what a belief attempted to explain is not the same as accepting its explanation.</p>
+      <p>The Advocate of the Apostate describes itself as a "sacred fire" of inner rebellion and awakening, challenging religious obedience and directing the seeker toward the divine within. But even an apostate must be willing to examine his own conclusions. Otherwise, apostasy simply creates another dogma. The moment I say: "Everything I have said must be believed because I said it," I have rebuilt the very prison I claimed to escape.</p>
+      <p>So do not worship the messenger. Test the message. We cannot choose every seed that was planted before us. We cannot choose every circumstance into which we were born. We cannot choose every person we meet. We cannot choose every harvest that comes into our lives. But we can choose many of the seeds we plant. And we cannot always choose who will harvest them.</p>
+      <p>That is the responsibility of godhood. You may plant a tree and never sit beneath it. You may teach somebody who eventually becomes greater than you. You may give an opportunity to somebody who never remembers your name. You may create something that future generations use without knowing who made it. You may love somebody whose children inherit the effect of that love.</p>
+      <p>You may prevent a trauma from being passed into another generation. You may plant something whose harvest you will never see. Plant it anyway. Because the value of a seed is not determined by whether the farmer personally eats the fruit. Be grateful to Nature— because you came from it. Be grateful to yourself— because you are participating in it. Be grateful to the people who helped you— because some of their seeds became your harvest. Be grateful even for the lessons born from difficult experiences— without ever calling the harm itself good. Be grateful to the dead— because you are living inside their harvest.</p>
+      <p>Be grateful for knowledge— because somebody had to plant it before you could inherit it. Be grateful for truth— because it does not need your permission to remain true. And be grateful for the light— because every generation can see farther than the generation before it. But remember: Light does not create truth. It reveals it.</p>
+      <p>You were born into a garden you did not create. Some trees were planted before you. Some are beautiful. Some are poisonous. Some provide shade. Some cast darkness. Some produce food. Some produce suffering. But now you are here. And because you are here, you are no longer merely a harvest. You are also a farmer.</p>
+      <p>You can plant. You can remove. You can cultivate. You can destroy. You can create opportunity. You can block opportunity. You can become an angel in somebody's environment. You can become a demon. You can create heaven. You can create hell. You can leave behind knowledge. You can leave behind trauma. You can leave behind love.</p>
+      <p>You can leave behind fear. And one day— you will return to the Most High. Not as a prince. Not because of what you possessed. Not because of the title people gave you. But as what you always were: an offspring of Nature. A god who was given a temporary opportunity to participate. So before you return— ask yourself: What will exist because I was here?</p>
+      <p>And when the answer comes, make sure it is something for which another generation can be grateful. Be grateful. Be a god.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 6                                                         -->
+  <!-- ============================================================ -->
+  <section id="part6" data-chapter="06" data-dek="Power begins when you see that definitions can be challenged and remade." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 6 — THE POWER TO DEFINE
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>If Nature is the Most High, then we must abandon the idea that human beings are the only offspring of the Most High. The elephant is an offspring of Nature. The lion is an offspring of Nature. The cow is an offspring of Nature. The tree is an offspring of Nature. The river, the soil, the insects, the birds, the smallest organisms that live beneath our feet—all are expressions of the same Nature from which we emerged.</p>
+      <p>So when we say, <span class="highlight-blood font-medium">"Ye are gods,"</span> we should not immediately turn the statement into another ladder. Humans above animals. Animals above plants. One race above another. One civilization above another. One person above another. That is precisely how the old hierarchies were constructed. But there is something else we must recognize. Although humans are not necessarily superior to everything else in Nature, <span class="highlight-gold font-medium">humans possess the power to declare what superiority means.</span></p>
+      <p>That is a very different kind of power. The ant builds. The monkey builds. The bird builds. The beaver changes its environment. The elephant remembers, communicates and cares for its young. The cow feeds its offspring. None of these things are uniquely human. Yet humanity looks at the world and creates categories. We decide what intelligence means.</p>
+      <p>We decide what civilization means. We decide what progress means. We decide what is beautiful. We decide what is primitive. We decide what is sacred. We decide what is food. I eat beef because human society has established the cow as an animal that can be eaten. The cow did not participate in that decision.</p>
+      <p>It cannot stand before humanity and say: <span class="highlight-blood font-medium">"This definition of my existence is unacceptable."</span> Not because its life is less valuable. Not because humans have proven themselves morally superior. But because the cow does not presently possess the power necessary to impose a different definition upon human society. If one day cows somehow developed the capacity to organize, communicate their interests to us, resist us and establish rules concerning their own treatment, the relationship would change.</p>
+      <p>The question would no longer be merely what humans say about cows. The cow would have acquired another kind of power: <span class="highlight-gold font-medium">the power to state otherwise.</span> This is why power matters. Power does not automatically make a statement true. The conqueror can be wrong. The king can be wrong. The majority can be wrong. A civilization can be wrong.</p>
+      <p>A religion can be wrong. But without sufficient power, even a correct idea may remain unheard. This is one of the great tragedies of human history. A person can possess wisdom and remain powerless. A people can possess a rich culture and be conquered. A civilization can possess knowledge and have that knowledge dismissed. A person can know the truth about his own experience and still be unable to make the world acknowledge it.</p>
+      <p>Power determines, to a great extent, <span class="highlight-blood font-medium">whose definition becomes socially effective.</span> That is why conquest has always been more than the acquisition of land. The conqueror acquires territory. Then he acquires authority. Then he acquires the right to name. He can call his religion civilization and yours superstition. He can call his philosophy knowledge and yours primitive thought.</p>
+      <p>He can call his customs normal and yours barbaric. And if he possesses enough power, those definitions can survive long after the original conquest. This is what happened repeatedly through colonial history. The conqueror did not merely take African land. He also attempted to define African people. He could say: <span class="highlight-blood font-medium">"This is primitive."</span> <span class="highlight-blood font-medium">"This is fetish."</span></p>
+      <p><span class="highlight-blood font-medium">"This is uncivilized."</span> And because he possessed the power to impose those definitions, the definitions gained authority. But authority is not truth. The fact that one person has the power to name another does not mean the name describes reality. This is why the Apostate must learn to distinguish <span class="highlight-gold font-medium">truth from dominance</span>. A thing can dominate without being true.</p>
+      <p>A thing can be true without dominating. And this is why knowledge and power must eventually meet. Knowledge tells you what you believe is true. Power determines how much of that understanding you can bring into the world.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 7                                                         -->
+  <!-- ============================================================ -->
+  <section id="part7" data-chapter="07" data-dek="Power is a tool. The question is what your power makes possible." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 7 — MONEY, POWER AND THE ACTIVE GOD
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>If power matters this much, then we must stop pretending that money is irrelevant. Money is not everything. But money is power. It can purchase time. It can purchase education. It can purchase mobility. It can purchase equipment. It can purchase access. It can protect a person from certain forms of dependence. It can turn an idea into a building.</p>
+      <p>It can turn knowledge into an institution. It can turn a person's private ability into something capable of affecting thousands of people. This does not mean that rich people are superior. A wealthy fool is still a fool. A rich criminal is still a criminal. A poor wise person may understand reality far better than a billionaire.</p>
+      <p>But wisdom without resources can remain trapped inside the person who possesses it. That is why the story in Ecclesiastes is so powerful. A poor wise man saves a city. His wisdom is real. His contribution is real. His achievement is real. Yet his poverty contributes to his being forgotten. The lesson is uncomfortable: <span class="highlight-blood font-medium">The world does not always reward wisdom according to its value.</span></p>
+      <p>Therefore, I will not teach people to worship poverty. Poverty can be inherited. Poverty can be imposed. Poverty can result from exploitation. Poverty can result from circumstances. But when a person has the opportunity to improve his condition, there is no inherent virtue in refusing to do so. Seek money. Not because money makes you better.</p>
+      <p>Seek money because money can increase your ability to act. Seek power. Not because power makes you superior. Seek power because power increases your ability to determine what happens within your circumstances. Seek freedom. Not because freedom makes you greater than those who remain constrained. Seek freedom because without it, much of your potential remains subject to somebody else's will.</p>
+      <p>The slave is subject to the master. That is a fact of the slave's condition. But the existence of that condition does not mean the slave should make obedience his life's purpose. If freedom is possible, <span class="highlight-gold font-medium">freedom should become the primary assignment.</span> And when freedom is obtained, another assignment begins: <span class="highlight-gold font-medium">What will you do with it?</span></p>
+      <p>This is where the meaning of godhood becomes practical. To call yourself a god while possessing no responsibility for your power is childish. Godhood is not a crown. It is participation. You affect something. You alter something. You cause something. You create consequences. A person with money can create employment. Or exploitation. A person with political power can create stability.</p>
+      <p>Or oppression. A person with knowledge can educate. Or manipulate. A person with influence can encourage people. Or deceive them. The acquisition of power is therefore not the conclusion. It is the beginning of responsibility. And this is why I say: <span class="highlight-blood font-medium">Become powerful if you can.</span> But don't become powerful merely to stand on another person's neck.</p>
+      <p>Become powerful enough that your existence cannot easily be dictated by someone else's definition of what you are allowed to be. Then use that power to create. That is the difference between <span class="highlight-gold font-medium">possessing power</span> and <span class="highlight-gold font-medium">being an active god</span>.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 8                                                         -->
+  <!-- ============================================================ -->
+  <section id="part8" data-chapter="08" data-dek="Having power is not proof that one life is worth more than another." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 8 — THE HIERARCHY OF MEN
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>Human beings have spent centuries confusing power with superiority. Someone conquers a territory and declares himself its rightful ruler. Someone acquires wealth and declares himself more important. Someone wins a war and writes the history. Someone controls education and determines what children are taught. Someone controls religion and determines what is sacred. Someone controls the economy and determines who gets access to opportunity.</p>
+      <p>Someone controls language and determines what words are permitted to mean. Eventually, power becomes invisible because its definitions become normal. The child grows up inside the hierarchy and assumes that the hierarchy is simply the way reality is. But it isn't necessarily reality. It is often <span class="highlight-blood font-medium">the arrangement produced by history and maintained by power.</span></p>
+      <p>This is why the statement <span class="highlight-gold font-medium">"we are higher animals"</span> deserves examination. Higher according to whom? According to what measurement? Who designed the scale? Why should the ability to perform the things humans value most become the universal measurement of existence? An ant does not need to build a human city to prove its worth. A bird does not need to speak human language to prove its intelligence.</p>
+      <p>A lion does not need to participate in human society to justify its existence. We created the measurement. Then we judged ourselves by the measurement we created. That is not an objective discovery of superiority. It is an act of definition. And the same thing happens between human societies. One civilization becomes powerful enough to dominate another.</p>
+      <p>Then it describes itself as advanced and the conquered people as backward. The conquered people may eventually begin to believe it. That is perhaps the most complete form of conquest: <span class="highlight-blood font-medium">when the conquered begin to judge themselves using the conqueror's standards.</span> This is why the Apostate must be careful. If you reject one hierarchy only to create another, you have learned nothing.</p>
+      <p>If you reject the religious claim that one people are chosen but decide that your own people are inherently superior, you have learned nothing. If you reject colonial definitions of Africa only to declare another civilization universally inferior, you have learned nothing. If you reject human superiority over animals only to create another absolute hierarchy, you have learned nothing.</p>
+      <p>The lesson is not that there are no differences. There are differences. There are differences in strength. Differences in intelligence. Differences in wealth. Differences in influence. Differences in ability. Differences in circumstances. But <span class="highlight-gold font-medium">difference does not automatically produce universal worth.</span> A person can be stronger than me without being worth more than me. A person can be richer than me without being more human than me.</p>
+      <p>A nation can conquer another nation without proving that its culture is universally superior. A human can dominate a cow without proving that the human possesses greater intrinsic worth in the universe. Power establishes relationships. It does not automatically establish truth. This distinction must remain at the center of the philosophy. Otherwise, the Apostate will simply become another priest of another hierarchy.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 9                                                         -->
+  <!-- ============================================================ -->
+  <section id="part9" data-chapter="09" data-dek="Freedom includes the work of naming yourself." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 9 — THE FREEDOM TO DEFINE YOURSELF
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>Every human being enters the world already named. Before you can speak, somebody has already decided what you are. Your parents give you a name. Your society gives you an identity. Your culture gives you expectations. Your religion may give you a purpose. Your nation gives you citizenship. Your class gives you a social position.</p>
+      <p>Your circumstances give you limitations. And sometimes people with greater power give you definitions you never chose. This is why freedom is more complicated than removing chains. Freedom includes the ability to participate in defining yourself. A slave can be told: <span class="highlight-blood font-medium">"This is what you are."</span> A colonized person can be told: <span class="highlight-blood font-medium">"This is what your people are."</span></p>
+      <p>A poor person can be told: <span class="highlight-blood font-medium">"People like you cannot achieve this."</span> A religious person can be told: <span class="highlight-blood font-medium">"You are not permitted to question this."</span> A child can be told: <span class="highlight-blood font-medium">"This is what you must become."</span> And if the person has insufficient power to challenge the definition, the definition can become a prison. This is why knowledge matters.</p>
+      <p>Knowledge gives you the ability to question. Power gives you the ability to act. Money can give you resources with which to act. Freedom gives you room to act. But none of these things should become another religion. The purpose is not to replace one master with another. The purpose is to become increasingly capable of determining your own participation in existence.</p>
+      <p>That is why the Apostate must eventually move beyond rebellion. It is easy to say: <span class="highlight-gold font-medium">"I reject what they taught me."</span> The harder question is: <span class="highlight-gold font-medium">"What will I build now that I am free to think?"</span> If you spend your entire life fighting the religion you rejected, that religion may still control your life. If you spend your entire life hating the civilization that oppressed your ancestors, that civilization may still determine your identity.</p>
+      <p>If you spend your entire life proving that someone else is wrong, you may never discover what you are capable of creating. Freedom requires creation. And creation requires power. This is why money matters. This is why education matters. This is why relationships matter. This is why institutions matter. This is why political and economic freedom matter.</p>
+      <p>A powerless person may possess profound ideas. But if he cannot communicate them, preserve them, distribute them, or protect himself from those who wish to silence him, his influence may remain small. That is not an argument that power makes his ideas true. It is an acknowledgment that <span class="highlight-blood font-medium">truth and influence are different things.</span> The truth may exist without power.</p>
+      <p>But changing the world often requires power. Therefore, acquire what you need. Build what you need. Learn what you need. Become capable. Not so that you can become another master. But so that you can become increasingly difficult to enslave. And when you acquire the ability to define yourself, remember those who still cannot. Because the purpose of freedom is not merely to escape.</p>
+      <p>It is to determine what kind of world your freedom will produce.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PART 10                                                        -->
+  <!-- ============================================================ -->
+  <section id="part10" data-chapter="10" data-dek="Your life becomes visible in what you leave capable of growing." class="anchor-link part-card p-5 md:p-7 rounded-lg my-10">
+    <h2 class="heading-god text-2xl md:text-3xl flex items-center gap-2">
+      <span class="text-[#a94747]">⛧</span> PART 10 — WHAT WILL YOU LEAVE BEHIND?
+    </h2>
+    <div class="mt-4 space-y-4 leading-relaxed text-[#e1d0d0]">
+      <p>Now we return to the beginning. Nature is the Most High. We are its offspring. So is everything around us. We did not create Nature. We emerged from it. We did not create the first harvest we received. We inherited it. We did not choose every circumstance into which we were born. We inherited those too.</p>
+      <p>That is fate. But we are not merely inheritors. Once we become conscious, we become participants. We begin to plant. This is where karma becomes visible. You do not need an invisible accountant to explain consequence. Plant a seed and something may grow. Teach a child and that knowledge may travel through generations. Abuse a child and the wound may travel through generations.</p>
+      <p>Create employment and families may eat. Create war and generations may suffer. Build a school and people may become capable of things you never imagined. Destroy knowledge and people who never knew you may become poorer because of it. The person who plants the seed is not necessarily the person who eats the fruit. This is one of the most profound facts of existence.</p>
+      <p>We are constantly eating what the dead planted. And the dead are constantly living through what we plant. This is why reincarnation can be understood without requiring the same consciousness to return in another body. Something of us is continually reborn. Our ideas. Our knowledge. Our influence. Our love. Our trauma. Our creations. Our descendants.</p>
+      <p>Our mistakes. Our consequences. You do not need to return as another person for something of you to continue. You are already continuing through the world. Your body will eventually return to Nature. But your effects may remain. And this brings us to gratitude. Be grateful for the people whose seeds became your harvest. The person who invented something you use.</p>
+      <p>The person who preserved knowledge you inherited. The person who built something you depend upon. The person who fought for a freedom you now take for granted. The person who loved someone who eventually loved you. The person whose mistake became your lesson. The person whose courage opened a door for you. You are standing on an enormous inheritance.</p>
+      <p>Much of it was created by people who never knew your name. So be grateful. But gratitude has a second side. If you are grateful for what others planted, then ask yourself: <span class="highlight-gold font-medium">What are you planting?</span> What will a child receive from you? What will your community receive? What will your country receive? What will the people who work with you receive?</p>
+      <p>What will the people who disagree with you receive? What will the future receive? This is where power finally acquires meaning. Money is not the destination. Power is not the destination. Freedom is not the destination. They are instruments. The question is what they make possible. A person who becomes wealthy can create opportunity. A person who becomes powerful can protect people.</p>
+      <p>A person who becomes educated can spread knowledge. A person who becomes influential can change definitions. A person who becomes free can help others become free. Or all these things can be used for selfishness. That choice is yours. And that is why I say: <span class="highlight-blood font-medium">Be grateful.</span> Be grateful for Nature, because without it there would be no you.</p>
+      <p>Be grateful for the world you inherited, even while recognizing its defects. Be grateful for your ancestors, without pretending that everything they did was right. Be grateful for knowledge, without treating knowledge as finished. Be grateful for your circumstances, without surrendering to circumstances you can change. Be grateful for freedom, and use it. Be grateful for power, and be responsible with it.</p>
+      <p>Be grateful for money, and make it useful. Be grateful for life, and participate in it. But never turn gratitude into submission. Never allow someone to use gratitude to make you comfortable with slavery. Never allow someone to use religion to make you accept ignorance. Never allow someone to use poverty as proof of virtue.</p>
+      <p>Never allow someone to use wealth as proof of superiority. Never allow someone to use conquest as proof of truth. And never allow yourself to become so powerful that you forget that the people beneath your power are also expressions of the Most High. The lion does not need to become human. The cow does not need to become human.</p>
+      <p>The tree does not need to become human. They do not need our hierarchy to justify their existence. And neither do we. The Most High does not require a ladder. <span class="highlight-gold font-medium">We created the ladder.</span> And because we created it, we can question it. We can dismantle it. We can refuse to confuse power with truth.</p>
+      <p>But we should also understand power well enough not to become its victim. Because whether we like it or not, power matters. The powerless may know the truth and still be ignored. The poor wise man may save a city and still be forgotten. The conquered may possess a rich civilization and still have its history rewritten.</p>
+      <p>The oppressed may know their humanity and still have another person define them. So acquire power. Acquire money. Acquire knowledge. Acquire freedom. But do not acquire them merely to become the next person standing at the top of someone else's ladder. Acquire them so that you can participate. Acquire them so that you can choose.</p>
+      <p>Acquire them so that you can create. Acquire them so that you can protect what matters. Acquire them so that your voice cannot easily be erased. Acquire them so that when someone attempts to define you, you possess enough power to say: <span class="highlight-blood font-medium">"No. I will participate in defining myself."</span> And when you finally possess that power, remember the philosophy with which we began.</p>
+      <p>You are not the Most High. You are an offspring of the Most High. And so is the person standing beside you. And so is the animal beneath your feet. And so is the forest. And so is the river. And so is the soil. You are part of Nature. You are not outside it.</p>
+      <p>You are not its owner. You are one of its expressions. And your particular gift is not that you have been appointed universal ruler. Your gift is that you can become conscious of your participation and deliberately decide what you will contribute. That is your godhood. Not superiority. <span class="highlight-gold font-medium">Participation.</span> Not domination. <span class="highlight-gold font-medium">Agency.</span> Not possession. <span class="highlight-gold font-medium">Creation.</span></p>
+      <p>Not conquest. <span class="highlight-gold font-medium">Responsibility.</span> And eventually, every active god must face the same question: <span class="highlight-blood font-medium">What did you do with the power you were given?</span> Not what did you believe. Not what did you call yourself. Not which religion you followed. Not which civilization conquered another. Not how much you accumulated. Not how loudly you claimed to know the truth.</p>
+      <p>But: <span class="highlight-gold font-medium">What did you plant?</span> Because somebody will inherit it. You may never meet them. They may never know your name. They may never know that you existed. But they will live inside the consequences of your participation. So plant carefully. Plant knowledge. Plant freedom. Plant courage. Plant opportunity. Plant prosperity. Plant love. Plant truth.</p>
+      <p>Plant questions. Plant beauty. Plant something that makes the world more capable than you found it. And when your body finally returns to the Most High, let something of your participation remain. Then gratitude becomes more than a word. You are grateful because you received. You are responsible because you received. And you become worthy of what you received by giving something back.</p>
+      <p><span class="highlight-blood font-medium">You inherited a world.</span> <span class="highlight-blood font-medium">You will leave a world behind.</span> <span class="highlight-gold font-medium">What happens between those two moments is your life.</span> Be grateful. Plant wisely. And let time test what you have planted.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FINAL CONCLUSION: "BE GRATEFUL" (full text from your sermon)   -->
+  <!-- ============================================================ -->
+  <section class="part-card p-5 md:p-7 rounded-lg my-10 border-l-4 border-[#b33a3a]">
+    <div class="space-y-3 leading-relaxed text-[#e1d0d0]">
+      <p class="text-xl font-light text-[#d9b382]">BE GRATEFUL</p>
+      
+      <p>Be grateful to Nature — because you came from it.</p>
+      <p>Be grateful to yourself — because you are participating in it.</p>
+      <p>Be grateful to the people who helped you — because some of their seeds became your harvest.</p>
+      <p>Be grateful even for the lessons born from difficult experiences — without ever calling the harm itself good.</p>
+      <p>Be grateful to the dead — because you are living inside their harvest.</p>
+      <p>Be grateful for knowledge — because somebody had to plant it before you could inherit it.</p>
+      <p>Be grateful for truth — because it does not need your permission to remain true.</p>
+      <p>And be grateful for the light — because every generation can see farther than the generation before it.</p>
+      <p>But remember: Light does not create truth. It reveals it.</p>
+      
+      <div class="divider-crimson my-4"></div>
+      
+      <p class="text-center text-[#b38686] text-lg font-light tracking-wide">⚔️ Be grateful. Be a god. ⚔️</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <div class="footnote text-center">
+    <p class="text-[#b38a8a]">The Apostate · Author of the Lanklace Library</p>
+    <p class="text-xs text-[#5f4545] mt-1">
+      <a href="https://lanklace.globalcreest.com" target="_blank" rel="noopener" class="underline decoration-[#5a2d2d]">lanklace.globalcreest.com</a>
+    </p>
+  </div>
+
+</main>
+</body>
+</html>
